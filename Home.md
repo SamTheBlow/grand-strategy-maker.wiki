@@ -3,4 +3,4 @@
 There will not be much to read here initially.
 The wiki will, for now, be used mainly to give a better idea of what this project aims to do.
 
-This wiki will also contain guidelines for code contribution.
+Looking to contribute? Here are the [guidelines for code contribution](https://github.com/SamTheBlow/grand-strategy-game/wiki/Guidelines-for-code-contribution)!
