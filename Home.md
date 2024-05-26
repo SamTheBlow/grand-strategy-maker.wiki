@@ -1,6 +1,5 @@
 # Welcome to the grand-strategy-game wiki!
-
-There will not be much to read here initially.<br>
-The wiki will, for now, be used mainly to give a better idea of what this project aims to do.
-
-Looking to contribute? Here are the [guidelines for code contribution](https://github.com/SamTheBlow/grand-strategy-game/wiki/Guidelines-for-code-contribution)!
+The wiki aims to provide any kind of useful information regarding this project.<br>
+<br>
+Looking to contribute? The project, in its current state, mostly needs programming, art and design. Later on, it may also need audio and translations.<br>
+If you're looking to contribute code, here are the [guidelines for code contribution](https://github.com/SamTheBlow/grand-strategy-game/wiki/Guidelines-for-code-contribution)! And, if you have a question regarding the code, you might find an answer [here](https://github.com/SamTheBlow/grand-strategy-game/wiki/Code-explanations).
