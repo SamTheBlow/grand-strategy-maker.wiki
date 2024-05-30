@@ -10,6 +10,9 @@ Right before release:
 - Create the new release on GitHub. The new version is now released.
 
 Right after release:
+- Close the version's milestone.
+- Create new milestones if needed.
+- Look back at all the issues to close obsolete issues and to move issues to new milestones.
 - Bump the project's version in the files (currently only found in the Godot project settings).
-- Create a new devlog/announcement thread in the discussions
-- Determine what's planned for the next version
+- Create a new devlog/announcement thread in the discussions.
+- Determine what's planned for the next version.
