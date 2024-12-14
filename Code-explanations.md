@@ -28,9 +28,19 @@ In save files, the default AI personality type is the value chosen for the "Defa
 The only supported save format is currently JSON. Saving as binary is planned and desired, and there are already a few (unused) classes made for binary save/load, but it's not ready yet.<br>
 There are many classes dedicated to saving and loading, particularly, ``game_load.gd`` and ``game_save.gd``. Most if not all objects in the code have separate classes for converting from and to raw data.<br>
 <br>
-## Scenario
-Currently, the code still uses the old test map I made in early development. The test map is isolated in its own folder "scenarios" and may be removed at any time as it is obsolete. The name "scenario" is misleading, too: it's not a scenario, it's just the test map. You may find code in some classes dedicated to loading the test map, usually referring to it as "scenario". It has to be loaded differently than usual because it was built directly using the engine instead of using JSON.<br>
-<br>
+## Maps
+The game has 3 built-in maps. Internally, these are stored as JSON files, like any other save file. The first two are test maps. The third one is special: it is hard coded to generate new worlds using the provided settings. Currently, users cannot use this feature for their own maps.
+<br><br>
+If you want to make your own map: information about a map is stored in a dictionary with the key "meta". So for example:
+```json
+{
+    "meta": {
+        "name": "My custom map",
+        "icon": "./icon.png"
+    }
+}
+```
+
 ## Networking
 Objects that require synchronization between server and clients do it all manually in their code. These objects must always have the same node path in the scene tree, otherwise synchronization will fail. Yes, this means that anything that needs to be synchronized needs to extend the Node class and be added to the scene tree.<br>
 <br>
