@@ -2,7 +2,7 @@
 Unlike many other projects, this project was straight up designed to be easy to setup.
 
 In fact, you don't need to install anything!
-- Download [Godot 4.3.x](https://godotengine.org/download/archive/4.3-stable/).
+- Download [Godot 4.5.x](https://godotengine.org/download/archive/4.5-stable/).
 - Download [this game's code](https://github.com/SamTheBlow/grand-strategy-game/archive/refs/heads/main.zip).
 - Extract the code on your computer.
 - Launch Godot.
