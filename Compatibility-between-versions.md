@@ -34,6 +34,8 @@ Note that versions 1 and 2 did not have any way to interact, so they are exclude
 > v5 stores them inside the "components" key, as the object with id 0. Keys for individual settings are in snake_case. Allows missing values and uses default values.
 - 4.0: save files never have game generation tools run on them.
 > v5 allows different generation tools to be used on individual projects. They are stored in the "components" key, each with their own unique id. They only ever run once: the first time the game leaves setup phase.
+- 4.0: GamePlayer data uses the "is_human" property along with the "username" property to automatically assign players.
+> v5 instead uses a new key "users" in the JSON root that maps player usernames to a GamePlayer id.
 - 4.1: in save files, the default value for AI personality is the one defined in the game rules.
 > v5 defaults to 0.
 - 4.1: diplomacy action data saves a list of already performed actions on that turn.
