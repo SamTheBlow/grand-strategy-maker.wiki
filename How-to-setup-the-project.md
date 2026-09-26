@@ -1,11 +1,11 @@
 ### How to setup the project
-Unlike many other projects, this project was straight up designed to be easy to setup.
+Unlike many projects out there, this one is incredibly easy to setup.
 
 In fact, you don't need to install anything!
-- Download [Godot 4.5.x](https://godotengine.org/download/archive/4.5-stable/).
-- Download [this game's code](https://github.com/SamTheBlow/grand-strategy-game/archive/refs/heads/main.zip).
-- Extract the code on your computer.
+- Download [Godot 4.7.x](https://godotengine.org/download/archive/4.7-stable/).
+- Download [this project](https://github.com/SamTheBlow/grand-strategy-game/archive/refs/heads/main.zip).
+- Extract the zip file's contents.
 - Launch Godot.
 - Have Godot scan the folder where you just extracted the code.
 
-You should now be able to select the game and edit/play it.
+You should now be able to select the project and edit/run it.
